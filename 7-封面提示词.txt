@@ -1,0 +1,74 @@
+【封面提示词】《万古长生不如朝生暮死》
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+一、主封面
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【基础信息】
+- 书名：《万古长生不如朝生暮死》
+- 类型：东方玄幻
+- 比例：3:4 竖版
+- 风格：国风写意 + 暗调氛围
+- 色调：深蓝夜空 + 月白色昙花 + 暖黄灯火（冷暖对比）
+
+【AI提示词 · 方案A：意境优先（推荐）】
+
+正面提示词：
+A single white epiphyllum (night-blooming cereus) blooming under moonlight, its petals glowing with faint ethereal light, half of the flower is vibrant and alive while the other half is withering into golden dust, a solitary young man's silhouette in Daoist robes standing beneath it, his back turned, looking toward a distant horizon where countless stars are falling, ancient Chinese ink wash painting style blended with cinematic fantasy art, deep indigo night sky, silver moonlight piercing through clouds, scattered falling petals turning into stardust, melancholic yet hopeful atmosphere, dramatic chiaroscuro, ultra detailed, 4k, ethereal, philosophical
+
+负面提示词：
+nsfw, low quality, blurry, watermark, text, signature, cropped, deformed, western dragon, gun, modern clothing, mecha, bright daylight, cartoon, anime, 3D render
+
+【AI提示词 · 方案B：人物为主】
+
+正面提示词：
+A young Daoist cultivator, 18 years old male with black hair and deep ancient eyes that hold centuries of weariness, wearing simple worn gray robes, sitting lazily on a broken stone wall, one hand holding a cup of tea, the other holding a dried epiphyllum flower, behind him is a small rustic town with warm lantern light and chimney smoke, in front of him is a vast dark wilderness with a massive ominous sect fortress in the distance, the contrast between the warm mundane life and the cold cultivation world, a giant moon in the night sky with the shadow of a wilting flower imprinted on it, Chinese ink painting meets dark fantasy illustration style, dramatic lighting, 4k, ultra detailed, cinematic
+
+负面提示词：
+nsfw, low quality, blurry, watermark, text, signature, cropped, deformed, armor, crown, modern clothing, bright colors, cheerful
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+二、文字层设计
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+书名字体：毛笔行草，遒劲有力，大字竖排或横排居中偏上
+字号层级："万古长生不如朝生暮死" → 主标题
+字号颜色：月白色（#F0F0E8）配淡金色描边
+特殊效果：文字边缘有细碎光点如昙花瓣飘散
+
+作者名：小鱼儿 / 著
+位置：封面底部，小字，与标题同色系
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+三、分卷封面（5卷）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【第一卷：青石镇·风起】
+画面：远景一个小镇的剪影，近景是一株含苞待放的昙花，花瓣上有细微裂痕，象征风暴将至。色调偏暖，但天边有乌云。
+提示词：A small peaceful Chinese ancient town nestled in green hills at dusk, warm lantern lights dotting the streets, a single epiphyllum bud in the foreground just beginning to open, a crack visible on one petal, dark storm clouds gathering on the far horizon, the calm before the storm, traditional Chinese landscape painting style, warm golden hour light, cinematic, 4k
+
+【第二卷：窥天阁·逃亡】
+画面：一只巨大的眼睛图案悬浮在夜空中，地面上一个渺小的人影在奔跑，周围是破碎的山河。色调偏冷，灰蓝。
+提示词：A giant mystical eye symbol floating in a stormy night sky, its gaze casting a cold beam downward, a lone figure running across a desolate mountain path below, shattered landscape, ancient ruins half-buried, cold blue and gray color palette, sense of being hunted, Chinese dark fantasy art, dramatic lighting, 4k, ultra detailed
+
+【第三卷：轮回之重】
+画面：一面古老的铜镜立在废墟中，镜面映出无数个重叠的人影（代表前世），镜前一人静立。色调偏暗金+暗红。
+提示词：An ancient bronze mirror standing upright in a field of ruins, the mirror surface reflecting countless overlapping faint silhouettes of the same person at different ages, a young cultivator standing before it in silence, withered trees and scattered bones around, dark gold and dark crimson color palette, heavy and melancholic atmosphere, Chinese ink wash meets surreal fantasy, dramatic chiaroscuro, 4k, ultra detailed
+
+【第四卷：昙花一现】
+画面：昙花盛放到最灿烂的瞬间，花瓣正在燃烧，火光中一个身影拔剑。色调金红+白。
+提示词：An epiphyllum flower in full magnificent bloom, its petals are on fire burning brilliantly, the flames forming the shape of a sword, a silhouetted figure drawing the sword within the blaze, the fire illuminating the darkness around it, gold and crimson against pure white, the peak of fleeting beauty, Chinese phoenix-fire fantasy art style, dramatic lighting, 4k, ultra detailed, breathtaking
+
+【第五卷：死生道果】
+画面：一朵昙花一半枯萎一半盛放，花心凝结出一颗半透明的果实（道果），背景是星辰轮回的旋涡。色调深邃宇宙色。
+提示词：A single epiphyllum flower half in full bloom and half withered, a translucent crystal-like fruit forming at its center containing swirling miniature galaxies, the background is an endless cosmic vortex of stars being born and dying in cycles, the boundary between life and death dissolving, profound and transcendent atmosphere, cosmic Chinese fantasy art, deep space colors with ethereal white, 4k, ultra detailed, awe-inspiring
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+四、平台尺寸适配
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+番茄小说封面要求：3:4 竖版（通常 600×800px 或 750×1000px）
+文字安全区：主标题在画面中上 1/3 区域内，避免被 UI 遮挡
+底部留白：下方 15% 区域不要放核心元素（可能被推荐标签遮挡）
+
+主封面建议使用方案A（意境优先），点击率更高。
